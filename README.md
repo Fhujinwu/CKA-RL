@@ -1,3 +1,5 @@
+
+
 <h1 align="center">
      <br>Continual Knowledge Adaptation for Reinforcement Learning
 <p align="center">
@@ -103,7 +105,7 @@ Reinforcement Learning enables agents to learn optimal behaviors through interac
     > ⚠️ Note: Before running the following scripts, ensure that all methods (including baselines) have been executed; otherwise, `process_results.py` may fail due to missing result files.
     ```bash
     # Step 1. Gather all results from experiment logs
-    python extract_results.py
+    python extract_results.py --tag main
 
     # Step 2. Process the aggregated results
     python process_results.py
