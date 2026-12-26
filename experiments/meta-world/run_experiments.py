@@ -37,7 +37,7 @@ def parse_args():
     parser.add_argument("--start-mode", type=int, default=0)
     parser.add_argument("--tag", type=str, default="Debug")
     parser.add_argument("--debug", type=str2bool, default=False)
-    parser.add_argument("--pool_size", default=20)
+    parser.add_argument("--pool_size", default=8)
     parser.add_argument("--encoder_from_base", action="store_true")
     parser.add_argument("--fuse_heads", action="store_true")
     parser.add_argument("--delta_theta_mode", type=str, default="T")
